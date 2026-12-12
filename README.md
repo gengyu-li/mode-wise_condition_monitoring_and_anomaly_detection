@@ -76,4 +76,6 @@ The source code is provided to support research reproducibility. The version cor
 
 ## License
 
-The original source code in this repository is intended to be distributed under the MIT License. Third-party datasets are not included and remain subject to their respective terms of use.
+The original source code in this repository is licensed under the MIT License.
+Third-party datasets are not redistributed and remain subject to their
+respective licenses and terms of use.
