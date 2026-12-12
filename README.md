@@ -5,8 +5,6 @@
 
 This repository provides the Python implementations and Jupyter Notebooks associated with our research on mode-wise condition monitoring using the N-CMAPSS and Server Machine Dataset (SMD).
 
-The repository is intended to support the reproducibility of the experimental procedures and results presented in the accompanying manuscript submitted to *Scientific Reports*.
-
 ## Repository Structure
 
 ```text
