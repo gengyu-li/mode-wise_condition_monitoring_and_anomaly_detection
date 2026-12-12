@@ -72,6 +72,11 @@ The notebooks include data preprocessing, experimental procedures, and performan
 
 The source code is provided to support research reproducibility. The version corresponding to the published manuscript will be archived for permanent reference.
 
+## Citation
+
+The source code corresponding to this study (v1.0.0)
+is archived on Zenodo (DOI: https://doi.org/10.5281/zenodo.25113375)
+
 ## License
 
 The original source code in this repository is licensed under the MIT License.
